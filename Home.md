@@ -1,1 +1,1 @@
-Welcome to the azure-func-webhook wiki!
+Test webhook
